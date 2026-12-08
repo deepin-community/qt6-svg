@@ -855,9 +855,9 @@ libQt6Svg.so.6 libqt6svg6 #MINVER#
  _ZTI8QSvgText@Qt_6_PRIVATE_API 6.12.0
  _ZTI9QSvgImage@Qt_6_PRIVATE_API 6.12.0
  _ZTI9QSvgTspan@Qt_6_PRIVATE_API 6.12.0
- _ZTISt23_Sp_counted_ptr_inplaceI16QSvgPatternPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
- _ZTISt23_Sp_counted_ptr_inplaceI17QSvgGradientPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
- _ZTISt23_Sp_counted_ptr_inplaceI19QSvgSolidColorPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTISt23_Sp_counted_ptr_inplaceI16QSvgPatternPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTISt23_Sp_counted_ptr_inplaceI17QSvgGradientPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTISt23_Sp_counted_ptr_inplaceI19QSvgSolidColorPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
  _ZTS10QSvgCircle@Qt_6_PRIVATE_API 6.12.0
  _ZTS10QSvgMarker@Qt_6_PRIVATE_API 6.12.0
  _ZTS10QSvgSwitch@Qt_6_PRIVATE_API 6.12.0
@@ -926,9 +926,9 @@ libQt6Svg.so.6 libqt6svg6 #MINVER#
  _ZTS8QSvgText@Qt_6_PRIVATE_API 6.12.0
  _ZTS9QSvgImage@Qt_6_PRIVATE_API 6.12.0
  _ZTS9QSvgTspan@Qt_6_PRIVATE_API 6.12.0
- _ZTSSt23_Sp_counted_ptr_inplaceI16QSvgPatternPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
- _ZTSSt23_Sp_counted_ptr_inplaceI17QSvgGradientPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
- _ZTSSt23_Sp_counted_ptr_inplaceI19QSvgSolidColorPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTSSt23_Sp_counted_ptr_inplaceI16QSvgPatternPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTSSt23_Sp_counted_ptr_inplaceI17QSvgGradientPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTSSt23_Sp_counted_ptr_inplaceI19QSvgSolidColorPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
  _ZTV10QSvgCircle@Qt_6_PRIVATE_API 6.12.0
  _ZTV10QSvgMarker@Qt_6_PRIVATE_API 6.12.0
  _ZTV10QSvgSwitch@Qt_6_PRIVATE_API 6.12.0
@@ -997,9 +997,9 @@ libQt6Svg.so.6 libqt6svg6 #MINVER#
  _ZTV8QSvgText@Qt_6_PRIVATE_API 6.12.0
  _ZTV9QSvgImage@Qt_6_PRIVATE_API 6.12.0
  _ZTV9QSvgTspan@Qt_6_PRIVATE_API 6.12.0
- _ZTVSt23_Sp_counted_ptr_inplaceI16QSvgPatternPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
- _ZTVSt23_Sp_counted_ptr_inplaceI17QSvgGradientPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
- _ZTVSt23_Sp_counted_ptr_inplaceI19QSvgSolidColorPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTVSt23_Sp_counted_ptr_inplaceI16QSvgPatternPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTVSt23_Sp_counted_ptr_inplaceI17QSvgGradientPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTVSt23_Sp_counted_ptr_inplaceI19QSvgSolidColorPaintSaIvELN9__gnu_cxx12_Lock_policyE2EE@Qt_6_PRIVATE_API 6.12.0
  _ZThn736_N15QSvgAnimateNodeD0Ev@Qt_6_PRIVATE_API 6.12.0
  _ZThn736_N15QSvgAnimateNodeD1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZThn736_N16QSvgAnimateColorD0Ev@Qt_6_PRIVATE_API 6.12.0
