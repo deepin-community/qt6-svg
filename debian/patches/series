@@ -7,3 +7,4 @@ fix-resolving-paint-servers-stack-overflow.patch
 unify-resource-identifier-parsing.patch
 refactor-create-separate-class-for-paint-servers.patch
 CVE-2026-95611_qsvgfe-gaussian-blur-fix-buffer-alloc-overflow.patch
+CVE-2026-155459_fix-exponential-time-traversal-in-detectcycles.patch
