@@ -1,3 +1,9 @@
+qt6-svg (6.8.0-0deepin9) unstable; urgency=medium
+
+  * Add CVE-2026-155459 security patches.
+
+ -- zhanghongyuan <zhanghongyuan@uniontech.com>  Wed, 23 Dec 2026 09:41:25 +0800
+
 qt6-svg (6.8.0-0deepin8) unstable; urgency=medium
 
   * Add CVE-2026-95611 security patches.
